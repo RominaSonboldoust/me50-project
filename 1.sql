@@ -1,10 +1,1 @@
-
-select
-    year,
-    round(avg(salary), 2) as "average salary"
-from
-    salaries
-group by
-    year
-order by
-    year desc;
+SELECT "year", ROUND(AVG("salary"), 2) AS "average salary" FROM "salaries" GROUP BY "year" ORDER BY "year" DESC;
